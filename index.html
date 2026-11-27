@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="theme-color" content="#fbf7f2">
+<title>单词点读本 · 入口</title>
+<style>
+  :root{--bg:#fbf7f2;--card:#fff;--ink:#2b2320;--ink2:#6d625b;--line:#ece2d8;--orange:#ff7a45;--orange-d:#e85f2b}
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html,body{margin:0;height:100%}
+  body{background:radial-gradient(760px 420px at 50% -10%,#ffe7d1 0%,rgba(255,231,209,0) 60%),var(--bg);
+    color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif}
+  #wrap{max-width:520px;margin:0 auto;padding:calc(28px + env(safe-area-inset-top)) 16px calc(28px + env(safe-area-inset-bottom))}
+  .hd{text-align:center;margin-bottom:22px}
+  .hd .ico{font-size:44px;line-height:1}
+  .hd h1{font-size:22px;font-weight:900;letter-spacing:.5px;margin:8px 0 6px}
+  .hd p{font-size:13px;color:var(--ink2);font-weight:650;line-height:1.6;margin:0}
+  .card{background:var(--card);border:1px solid #f2e6da;border-radius:18px;box-shadow:0 10px 30px rgba(90,60,30,.10);
+    padding:16px;margin-bottom:12px}
+  .card .t{font-size:15.5px;font-weight:850}
+  .card .s{font-size:12px;color:var(--ink2);font-weight:650;margin-top:4px;line-height:1.5}
+  .go{display:flex;align-items:center;justify-content:center;gap:8px;margin-top:12px;height:50px;border-radius:14px;
+    background:var(--orange);color:#fff;font-size:16px;font-weight:850;text-decoration:none;
+    box-shadow:0 8px 18px rgba(255,122,69,.3)}
+  .go:active{transform:scale(.99)}
+  .go.alt{background:#fff;color:#c25a1d;border:1.5px solid #ffcf9e;box-shadow:none}
+  .foot{font-size:11.5px;color:#a2968c;font-weight:600;text-align:center;line-height:1.7;margin-top:18px}
+  .foot b{color:var(--orange-d)}
+</style>
+</head>
+<body>
+<div id="wrap">
+  <div class="hd">
+    <div class="ico">📚</div>
+    <h1>单词点读本</h1>
+    <p>点开就能读：点单词发音、看中文、听自然拼读<br>第一次要输老师发的账号</p>
+  </div>
+
+  <div class="card">
+    <div class="t">完整版 · Part 1 + Part 2</div>
+    <div class="s">71 页图 · 247 个单词位，一本书全在里面</div>
+    <a class="go" href="./part1-2.html">📖 打开完整版</a>
+  </div>
+
+  <div class="card">
+    <div class="t">单册版 · 打开更快</div>
+    <div class="s">一节课一册，流量也小一点</div>
+    <a class="go alt" href="./part1.html">Part 1 · 人与成长（40 页）</a>
+    <a class="go alt" href="./part2.html" style="margin-top:8px">Part 2 · 情绪与感受（31 页）</a>
+  </div>
+
+  <div class="foot">
+    登录一次后，这台手机会记住，下次直接进<br>
+    忘记密码请联系老师 · <b>内容受保护，请勿转发账号</b>
+  </div>
+</div>
+</body>
+</html>
